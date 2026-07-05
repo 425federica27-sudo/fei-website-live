@@ -1,0 +1,175 @@
+---
+import '../styles/global.css';
+
+// All Gumroad links live here — swap these out later in one place.
+const freeProductUrl = "https://feisongs.gumroad.com/l/pvtyya";
+
+const packs = [
+  {
+    title: "Free Pack: 'Those Flowers'",
+    description: "Companion materials for our most popular song. Master the natural rhythm and phrasing of this beautiful classic.",
+    url: "https://feisongs.gumroad.com/l/pvtyya",
+  },
+  {
+    title: "Slow Sing-along Collection",
+    description: "Train your ear and muscle memory through slowed-down practice. Solidify your tones naturally, without any tension.",
+    url: "https://feisongs.gumroad.com/l/seyqcc",
+  },
+  {
+    title: "Master 'Zh' vs 'J'",
+    description: "Struggling with these tricky sounds? Learn my original 'Spoon Trick' to physically feel the exact mouth position instantly.",
+    url: "https://feisongs.gumroad.com/l/eygapm",
+  },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sing Chinese Songs With Fei — Mandarin Pronunciation Through Song</title>
+    <meta
+      name="description"
+      content="Train your Mandarin pronunciation through songs, vocal technique, and slow, guided practice — so you sound more natural and speak with confidence."
+    />
+  </head>
+
+  <body class="bg-neutral-50 text-neutral-900 antialiased selection:bg-neutral-900 selection:text-white">
+    <!-- 1. Header -->
+    <header class="mx-auto max-w-5xl px-6 py-8 flex items-center justify-between">
+      <a href="/" class="text-sm uppercase tracking-widest text-neutral-900">
+        Sing Chinese Songs With Fei
+      </a>
+      <a
+        href="#offer"
+        class="text-sm text-neutral-500 transition-colors hover:text-neutral-900"
+      >
+        Free Resources
+      </a>
+    </header>
+
+    <!-- 2. Hero -->
+    <section class="mx-auto max-w-3xl px-6 pt-24 pb-32 text-center">
+      <h1 class="text-4xl font-light leading-tight tracking-tight text-neutral-900 sm:text-5xl md:text-6xl">
+        Close the gap between knowing Chinese and speaking it.
+      </h1>
+      <p class="mx-auto mt-8 max-w-xl text-lg font-light leading-relaxed text-neutral-500">
+        Train your Mandarin pronunciation through songs, vocal technique, and slow,
+        guided practice — so you sound more natural and speak with confidence.
+      </p>
+      <div class="mt-12">
+        <a
+          href={freeProductUrl}
+          class="inline-block rounded-full bg-neutral-900 px-8 py-4 text-sm tracking-wide text-white transition-colors hover:bg-neutral-700"
+        >
+          Start with a free practice pack
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. The problem -->
+    <section class="mx-auto max-w-2xl px-6 py-24 text-center">
+      <p class="text-2xl font-light leading-relaxed text-neutral-800 sm:text-3xl">
+        You've studied for months. You understand more than you can say. But something
+        about how you sound still doesn't quite feel like you.
+      </p>
+    </section>
+
+    <!-- 4. The approach -->
+    <section class="mx-auto max-w-5xl px-6 py-24">
+      <div class="grid gap-16 md:grid-cols-3">
+        <div>
+          <h3 class="text-lg font-normal text-neutral-900">Through music</h3>
+          <p class="mt-3 text-sm font-light leading-relaxed text-neutral-500">
+            Songs make sounds memorable and natural. You train your ear and your mouth
+            at the same time, the way a singer does.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-lg font-normal text-neutral-900">Through the body</h3>
+          <p class="mt-3 text-sm font-light leading-relaxed text-neutral-500">
+            Pronunciation is physical. Clear guidance on mouth position and vocal
+            technique replaces guesswork with feel.
+          </p>
+        </div>
+        <div>
+          <h3 class="text-lg font-normal text-neutral-900">Through slow practice</h3>
+          <p class="mt-3 text-sm font-light leading-relaxed text-neutral-500">
+            Slow, guided repetition builds real muscle memory — so confidence shows up
+            when you actually speak.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Credibility strip -->
+    <section class="mx-auto max-w-3xl border-y border-neutral-200 px-6 py-16 text-center">
+      <p class="font-light text-neutral-500">
+        Trusted by more than 9,000 learners on YouTube.
+      </p>
+    </section>
+
+    <!-- 6. The offer -->
+    <section id="offer" class="mx-auto max-w-5xl px-6 py-32">
+      <div class="mx-auto mb-16 max-w-2xl text-center">
+        <h2 class="text-3xl font-light tracking-tight text-neutral-900">
+          Start learning today — free
+        </h2>
+        <p class="mx-auto mt-6 max-w-lg font-light leading-relaxed text-neutral-500">
+          Three free libraries to begin with. Choose wherever you feel the biggest gap.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-3">
+        {
+          packs.map((pack) => (
+            <a
+              href={pack.url}
+              class="group block rounded-2xl border border-neutral-200 p-8 transition-colors hover:border-neutral-900"
+            >
+              <h3 class="text-lg font-normal text-neutral-900">{pack.title}</h3>
+              <p class="mt-3 text-sm font-light leading-relaxed text-neutral-500">
+                {pack.description}
+              </p>
+              <span class="mt-6 inline-block text-sm text-neutral-900">Free →</span>
+            </a>
+          ))
+        }
+      </div>
+
+      <!-- Future premium slot -->
+      <a href="https://feisongs.gumroad.com/l/thbqje" class="group mt-6 block rounded-2xl border border-neutral-200 bg-white p-8 text-center transition-colors hover:border-neutral-900">
+  <h3 class="text-lg font-normal text-neutral-900">Premium Training: The 'R' Sound Masterclass</h3>
+  <p class="mt-3 text-sm font-light text-neutral-500">The ultimate extension pack designed to accompany our 'R' sound video guides and songs. Master the hidden physical mechanics with deep, guided practice.</p>
+  <span class="mt-4 inline-block rounded-full bg-neutral-900 px-6 py-2 text-xs text-white">Get Access — $3</span>
+</a>
+    </section>
+
+    <!-- 7. Closing call-to-action -->
+    <section class="mx-auto max-w-2xl px-6 py-32 text-center">
+      <h2 class="text-3xl font-light leading-tight tracking-tight text-neutral-900">
+        Ready to sound more like yourself in Chinese?
+      </h2>
+      <div class="mt-10">
+        <a
+          href={freeProductUrl}
+          class="inline-block rounded-full bg-neutral-900 px-8 py-4 text-sm tracking-wide text-white transition-colors hover:bg-neutral-700"
+        >
+          Get your free practice pack
+        </a>
+      </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 border-t border-neutral-200 px-6 py-12 sm:flex-row">
+      <p class="text-sm text-neutral-400">© 2026 Sing Chinese Songs With Fei</p>
+      <a
+        href="https://www.youtube.com/channel/UChie30T9ZZIviXowfoQ8ESQ"
+        class="text-sm text-neutral-400 transition-colors hover:text-neutral-900"
+      >
+        YouTube
+      </a>
+    </footer>
+  </body>
+</html>
